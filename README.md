@@ -7,7 +7,7 @@
 
 For projects that want to use spec-based development, this repository provides a template for storing that information in the form of a repository of its own.
 
-It combines multiple existing methods, based on [researches and papers](docs\method-citations.md). Among them, docs-as-code, MADR, architecture decision records and spec-driven development.
+It combines multiple existing methods, based on [researches and papers](docs/method-citations.md). Among them, docs-as-code, MADR, architecture decision records and spec-driven development.
 
 In age of AI-assisted development it's fundamental to register and catalog human decisions that guided the project's core.
 
