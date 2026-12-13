@@ -5,11 +5,15 @@
   <img src="https://img.shields.io/badge/built_with-Markdown-083FA1?style=flat-square&logo=markdown&logoColor=white" alt="built with Markdown"/>
 </p>
 
-Markdown template repository for a project's specifications, architecture notes and decision records. Claude on the web reads the files through its GitHub integration. `AGENTS.md` holds the instructions to paste into a Claude project.
+For projects that want to use spec-based development, this repository provides a template for storing that information in the form of a repository of its own.
 
-> On 11 December 2026, filled copies of the OpenSpec templates passed `openspec validate --all --strict`. Whether Claude follows `AGENTS.md` has not been checked. A search that day found no study of repository layouts for Claude on the web.
->
-> Co-authored with Claude Sonnet 5.5.
+It combines multiple existing methods, based on [researches and papers](docs\method-citations.md). Among them, docs-as-code, MADR, architecture decision records and spec-driven development.
+
+In age of AI-assisted development it's fundamental to register and catalog human decisions that guided the project's core.
+
+This method for development is especially helpful in continuous development of projects, for example, when work continues several weeks or months after a certain point, the AI agent accesses the repository spec before continuing, which help ensures that further changes and new additions stay in line with what is determined in the spec, not falling out of line or going beyond scope.
+
+Co-authored with Claude Sonnet 5.5.
 
 ## What It Contains
 
