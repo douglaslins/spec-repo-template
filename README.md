@@ -38,21 +38,19 @@ The folders and templates follow [OpenSpec](https://github.com/Fission-AI/OpenSp
 
 ## Setup for Claude on the Web
 
-1. Copy the files into a GitHub repository. Replace this `README.md` with one for your project.
-2. Fill the `[bracketed]` placeholders in `AGENTS.md` yourself. In one study of coding agents, files written by a language model lowered task success by about 3%. Files written by developers raised it by about 4% ([Gloaguen et al., 2026](https://arxiv.org/abs/2602.11988), preprint).
-3. Connect GitHub under **Customize > Connectors > GitHub Integration**. Then open a private Claude project, select **+** in project knowledge, select **GitHub** and pick the repository.
-4. In the file browser, leave out `AGENTS.md`, `THIRD_PARTY_NOTICES.md` and `openspec/changes/archive/`, which holds finished changes already reflected in `openspec/specs/`.
-5. Paste the text of `AGENTS.md` into the project instructions. Anthropic's [documentation for the GitHub integration](https://claude.com/docs/connectors/github) does not describe loading `AGENTS.md` or `CLAUDE.md` as instructions.
-6. Ask Claude to list the files it can see. Several files share the name `spec.md`. Anthropic does not document whether folder paths reach Claude. The first heading of each template names its domain or change.
-7. After each commit, select **Sync now** on the repository in project knowledge. Paste `AGENTS.md` again when it changes.
+1. Paste this repository link into a conversation and tell Claude to clone the template.
+2. In case you want to make changes to the template, fork the repository or attach the modified template files to the conversation
+3. Request Claude to fill in the fields of the template based on the information from available context, user decisions, written spec file submitted to the conversation, or manually written `AGENTS.md` file
+4. Replace this `README.md` with one for your project.
+5. Fill the `[bracketed]` placeholders in `AGENTS.md` yourself. In one study of coding agents, files written by a language model lowered task success by about 3%. Files written by developers raised it by about 4% ([Gloaguen et al., 2026](https://arxiv.org/abs/2602.11988), preprint).
 
 ## Usage
 
 `AGENTS.md` tells Claude to read the spec for a domain in full before it answers a question about behavior. A change follows three steps.
 
-1. Ask Claude to draft a change. `AGENTS.md` instructs Claude to return whole files with their paths: `proposal.md`, `tasks.md` and, when behavior changes, a delta spec at `specs/<domain>/spec.md`, all under `openspec/changes/<change-name>/`.
-2. Claude cannot commit, so commit the returned files yourself. Then select **Sync now**.
-3. When the change is finished, ask Claude to draft the merged `openspec/specs/<domain>/spec.md`. Commit it, then move the change folder to `openspec/changes/archive/<YYYY-MM-DD>-<change-name>/`.
+1. Give Claude its input. It is either the `AGENTS.md` you edited, or a description of the spec and your decisions.
+2. Claude writes each domain spec at `openspec/specs/<domain>/spec.md` and each decision record at `docs/decisions/NNNN-title-with-dashes.md` in MADR format. It fills the other template files that apply, such as `ARCHITECTURE.md` and `memory/constitution.md`.
+3. Claude returns whole files with their paths. Claude Code can commit them; on the web, commit them yourself. Then select **Sync now** if you connected through the GitHub integration.
 
 `AGENTS.md` also states when a change needs a `design.md` and when a decision needs a record in `docs/decisions/`.
 
@@ -60,7 +58,6 @@ The folders and templates follow [OpenSpec](https://github.com/Fission-AI/OpenSp
 
 - Any Claude plan, including Free, because the GitHub integration is available on every plan ([Anthropic documentation](https://claude.com/docs/connectors/github)).
 - A GitHub account with access to the repository, whether public or private.
-- One private Claude project, because the integration adds repository content only to projects not shared with other people.
 
 ## Known Limitations
 
