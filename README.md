@@ -5,13 +5,15 @@
   <img src="https://img.shields.io/badge/built_with-Markdown-083FA1?style=flat-square&logo=markdown&logoColor=white" alt="built with Markdown"/>
 </p>
 
-For projects that want to use spec-based development, this repository provides a template for storing that information in the form of a repository of its own.
+In age of AI-assisted development, it's fundamental to register and catalog human decisions that guided the project's core.
 
-It combines multiple existing methods, based on [researches and papers](docs/method-citations.md). Among them, docs-as-code, MADR, architecture decision records and spec-driven development.
+Because of this, I created a repository that provides a template for storing that information in the form of a repository of its own for those who want to use spec-based development.
 
-In age of AI-assisted development it's fundamental to register and catalog human decisions that guided the project's core.
+It combines multiple existing methods based on [researches and papers](docs/method-citations.md) - this includes docs-as-code, MADR, architecture decision records, and spec-driven development. 
 
-This method for development is especially helpful in continuous development of projects, for example, when work continues several weeks or months after a certain point, the AI agent accesses the repository spec before continuing, which help ensures that further changes and new additions stay in line with what is determined in the spec, not falling out of line or going beyond scope.
+This is especially helpful in continuous development of projects that extend beyond a single day life cycle.
+
+For example, when work continues several weeks or months after a certain point, the AI agent accesses the repository spec before continuing, which help ensures that further changes and new additions stay in line with what is determined in the spec without falling out of line or going beyond scope.
 
 Co-authored with Claude Sonnet 5.5.
 
